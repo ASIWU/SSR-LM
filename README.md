@@ -53,3 +53,9 @@ Each record produces a float32 NumPy file:
 - Contact models: `<id>.probabilities.npy`, shape `L x L`.
 
 `summary.json` lists the output files. Contact probabilities are symmetric and are saved without thresholding or structural decoding. The contact CNN processes EOS and padding before cropping to nucleotide length, so batch composition can affect sequence boundaries. Use batch size 2 when comparing with the existing benchmark runs.
+
+## License and attribution
+
+The SSR-LM source code is released under the [MIT License](LICENSE).
+The encoder is adapted from [Andrej Karpathy's llama2.c](https://github.com/karpathy/llama2.c).
+The upstream copyright notice and MIT license terms are retained; see [Third-party notices](THIRD_PARTY_NOTICES.md) for the adapted component and SSR-LM modifications.

@@ -1,3 +1,12 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 SSR-LM contributors
+# Copyright (c) 2023 Andrej
+# Adapted from Andrej Karpathy's llama2.c/model.py:
+# https://github.com/karpathy/llama2.c/blob/master/model.py
+# SSR-LM modifications include bidirectional attention, padding-mask handling,
+# and checkpoint-compatible RNA embedding inference.
+# See LICENSE and THIRD_PARTY_NOTICES.md.
+
 """Dense SSR-LM embedding inference."""
 from dataclasses import dataclass
 from typing import Tuple
